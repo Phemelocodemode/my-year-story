@@ -1,0 +1,8 @@
+{
+  "name": "my-year-story",
+  "description": "One plugin: a heartfelt story of your year, made from your own Claude chats.",
+  "owner": { "name": "Phemelocodemode" },
+  "plugins": [
+    { "name": "my-year-story", "source": "./", "description": "Turns someone's Claude chats into a heartfelt, illustrated story of their year, in their own words." }
+  ]
+}

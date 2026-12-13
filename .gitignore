@@ -1,0 +1,6 @@
+# never commit anyone's chats or finished stories
+story-work/
+*.zip
+!download/my-year-story.zip
+conversations*.json
+/*.html
