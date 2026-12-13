@@ -1,0 +1,372 @@
+{
+ "title": "The kitchen light",
+ "lang": "en",
+ "music": "lofi",
+ "theme": {
+  "ink": "#2b1a12",
+  "paper": "#fff2dc",
+  "accent": "#ffb347",
+  "display": "Baloo 2",
+  "body": "Nunito"
+ },
+ "defs": "<g id=\"loaf\"><path d=\"M4 70Q-8 30 20 22 34 4 64 10 92-4 118 12 150 6 158 30 178 44 162 70z\" fill=\"#c97b3a\"/><path d=\"M4 70h158v14q0 8-8 8H12q-8 0-8-8z\" fill=\"#a85f28\"/><g stroke=\"#f3c98b\" stroke-width=\"7\" stroke-linecap=\"round\"><path d=\"M42 26l12 26M78 20l12 28M114 22l12 26\"/></g></g><g id=\"brick\"><path d=\"M0 22h150v62H0z\" fill=\"#6b4a3a\"/><path d=\"M0 22l12-12h150l-12 12z\" fill=\"#82604e\"/><path d=\"M150 22l12-12v62l-12 12z\" fill=\"#54382b\"/></g><radialGradient id=\"glow\"><stop offset=\"0\" stop-color=\"#fff8e0\"/><stop offset=\"1\" stop-color=\"#fff8e0\" stop-opacity=\"0\"/></radialGradient>",
+ "slides": [
+  {
+   "type": "cover",
+   "bg": "#1d1730",
+   "fg": "#fff2dc",
+   "music": 1,
+   "title": "The kitchen light",
+   "text": "Sam, I went back through your 2026. Everything in quotation marks is something you really told me.",
+   "button": "Start, with sound",
+   "alt": "A small house at night with one lit window",
+   "art": "<g class=\"wide\" fill=\"#fff2dc\"><circle cx=\"70\" cy=\"44\" r=\"2\"/><circle cx=\"210\" cy=\"84\" r=\"1.6\"/><circle cx=\"330\" cy=\"30\" r=\"2\"/><circle cx=\"560\" cy=\"52\" r=\"1.6\"/><circle cx=\"700\" cy=\"26\" r=\"2\"/><circle cx=\"840\" cy=\"78\" r=\"1.8\"/></g><path class=\"wide\" d=\"M0 258H900V600H0z\" fill=\"#120d1c\"/><path d=\"M300 262V132l150-76 150 76v130z\" fill=\"#43365f\"/><path d=\"M282 140l168-92 168 92-10 14-158-84-158 84z\" fill=\"#1b1429\"/><path d=\"M400 160h100v64H400z\" fill=\"#ffcf70\"/><path d=\"M450 160v64M400 192h100\" stroke=\"#43365f\" stroke-width=\"4\"/><path d=\"M400 262h100l90 220H310z\" fill=\"#ffcf70\" opacity=\".14\"/>"
+  },
+  {
+   "type": "chat",
+   "bg": "#ffb347",
+   "fg": "#2b1a12",
+   "when": "18 January, 22:41",
+   "title": "You asked me where to start",
+   "bubbles": [
+    {
+     "quote": "hi so my gran gave me her old bread tin and I have never baked anything in my life"
+    },
+    {
+     "quote": "ok it came out like a brick. an actual brick.",
+     "note": "An hour later"
+    }
+   ],
+   "text": "Three weeks later you made another one."
+  },
+  {
+   "type": "scene",
+   "bg": "#e0705a",
+   "fg": "#2b1a12",
+   "music": 2,
+   "when": "7 February",
+   "title": "Brick number two",
+   "quote": "honestly I think the tin is disappointed in me",
+   "alt": "A loaf shaped like a brick on a table",
+   "art": "<path class=\"wide\" d=\"M0 250H900V600H0z\" fill=\"#3b2620\"/><path d=\"M250 190h400v16H250z\" fill=\"#a85f28\"/><path d=\"M276 206h14v70h-14zM610 206h14v70h-14z\" fill=\"#7c4a3b\"/><use href=\"#brick\" transform=\"translate(372 106)\"/><path d=\"M560 60q-18 30-70 48\" fill=\"none\" stroke=\"#fff2dc\" stroke-width=\"5\" stroke-dasharray=\"2 14\" stroke-linecap=\"round\"/>"
+  },
+  {
+   "type": "scene",
+   "bg": "#15111f",
+   "fg": "#fff2dc",
+   "music": 0,
+   "when": "14 March, 01:12",
+   "title": "You couldn't sleep, so you baked",
+   "quote": "at my gran's the kitchen light was always on. I used to fall asleep to it.",
+   "alt": "The same house, its window dark",
+   "art": "<g class=\"wide\" fill=\"#fff2dc\"><circle cx=\"70\" cy=\"44\" r=\"2\"/><circle cx=\"210\" cy=\"84\" r=\"1.6\"/><circle cx=\"330\" cy=\"30\" r=\"2\"/><circle cx=\"560\" cy=\"52\" r=\"1.6\"/><circle cx=\"700\" cy=\"26\" r=\"2\"/><circle cx=\"840\" cy=\"78\" r=\"1.8\"/></g><path class=\"wide\" d=\"M0 258H900V600H0z\" fill=\"#120d1c\"/><path d=\"M300 262V132l150-76 150 76v130z\" fill=\"#43365f\"/><path d=\"M282 140l168-92 168 92-10 14-158-84-158 84z\" fill=\"#1b1429\"/><path d=\"M400 160h100v64H400z\" fill=\"#251b38\"/>"
+  },
+  {
+   "type": "scene",
+   "big": true,
+   "bg": "#ffd9a8",
+   "fg": "#2b1a12",
+   "music": 2,
+   "when": "Saturday 4 April, 07:30",
+   "title": "“IT ROSE.”",
+   "quote": "I'm sitting on the kitchen floor looking at the oven like it's a tv",
+   "alt": "An oven with a risen loaf glowing inside",
+   "art": "<path class=\"wide\" d=\"M0 0H900V320H0z\" fill=\"#e9b98b\"/><path class=\"wide\" d=\"M0 250H900V600H0z\" fill=\"#7c4a3b\"/><path d=\"M350 20h200v246H350z\" fill=\"#f7eee2\"/><path d=\"M350 20h200v40H350z\" fill=\"#d9cbbb\"/><g fill=\"#2b1a12\"><circle cx=\"378\" cy=\"40\" r=\"9\"/><circle cx=\"410\" cy=\"40\" r=\"9\"/><circle cx=\"490\" cy=\"40\" r=\"9\"/><circle cx=\"522\" cy=\"40\" r=\"9\"/></g><rect x=\"372\" y=\"84\" width=\"156\" height=\"130\" rx=\"10\" fill=\"#2b1a12\"/><rect x=\"384\" y=\"96\" width=\"132\" height=\"106\" rx=\"6\" fill=\"#ff9d42\"/><use href=\"#loaf\" transform=\"translate(396 124) scale(.66)\"/><path d=\"M384 190h132\" stroke=\"#2b1a12\" stroke-width=\"4\"/><path d=\"M372 226h156\" stroke=\"#b7a696\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+  },
+  {
+   "type": "pair",
+   "left": {
+    "bg": "#4a2c22",
+    "fg": "#fff2dc",
+    "when": "January",
+    "title": "A brick",
+    "quote": "my brother tapped it on the table and laughed",
+    "alt": "A brick",
+    "art": "<path class=\"wide\" d=\"M0 128H500V400H0z\" fill=\"#2b1a12\"/><use href=\"#brick\" transform=\"translate(172 44)\"/>"
+   },
+   "right": {
+    "bg": "#3d6b58",
+    "fg": "#ffffff",
+    "when": "August",
+    "title": "Fourteen loaves",
+    "quote": "I kept one back for my brother and he cried, he says he didn't but he did",
+    "alt": "A loaf",
+    "art": "<path class=\"wide\" d=\"M0 128H500V400H0z\" fill=\"#264a3b\"/><use href=\"#loaf\" transform=\"translate(168 40)\"/>"
+   }
+  },
+  {
+   "type": "days",
+   "bg": "#23323f",
+   "fg": "#ffe0ad",
+   "music": 2,
+   "title": "46 days in a row",
+   "text": "From 23 July to 6 September, right before and after your first market. Brighter means we talked more.",
+   "stats": [
+    {
+     "big": "184",
+     "text": "days we talked"
+    },
+    {
+     "big": "820",
+     "text": "messages you sent"
+    },
+    {
+     "big": "21",
+     "text": "chats"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "bg": "#ffb347",
+   "fg": "#2b1a12",
+   "music": 2,
+   "title": "How many times did you say “honestly”?",
+   "options": [
+    "58",
+    "139",
+    "271"
+   ],
+   "answer": "271",
+   "reveal": "271 times.",
+   "right": "You know yourself.",
+   "wrong": "Higher.",
+   "after": "Honestly.",
+   "bars": [
+    {
+     "label": "honestly",
+     "count": "honestly",
+     "value": 271
+    },
+    {
+     "label": "temperature",
+     "count": "temperature",
+     "value": 145
+    },
+    {
+     "label": "thanks",
+     "count": "thanks",
+     "value": 141
+    },
+    {
+     "label": "flour",
+     "count": "flour",
+     "value": 127
+    },
+    {
+     "label": "brick",
+     "count": "brick",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "bg": "#e0705a",
+   "fg": "#2b1a12",
+   "title": "What you called beautiful",
+   "text": "Only three times all year, so I paid attention.",
+   "items": [
+    {
+     "quote": "the smell is beautiful",
+     "note": "4 April"
+    },
+    {
+     "quote": "that was a beautiful thing to say",
+     "note": "20 June"
+    },
+    {
+     "quote": "what a beautiful day, honestly",
+     "note": "29 August"
+    }
+   ]
+  },
+  {
+   "type": "dates",
+   "bg": "#cfe3d6",
+   "fg": "#2b1a12",
+   "title": "Things you were sure of",
+   "rows": [
+    {
+     "label": "The tin hates me",
+     "result": "It didn't",
+     "done": true
+    },
+    {
+     "label": "Nobody will come",
+     "result": "They came",
+     "done": true
+    },
+    {
+     "label": "Two bricks, then give up",
+     "result": "You didn't",
+     "done": true
+    },
+    {
+     "label": "Your brother didn't cry",
+     "result": "He did"
+    }
+   ],
+   "quote": "honestly I'm scared nobody will come"
+  },
+  {
+   "type": "scene",
+   "bg": "#bfe3ee",
+   "fg": "#2b1a12",
+   "music": 2,
+   "when": "Saturday 29 August",
+   "title": "You sold out",
+   "quote": "we sold out. fourteen loaves.",
+   "alt": "A market stall with a striped roof and three loaves",
+   "art": "<path class=\"wide\" d=\"M0 246H900V600H0z\" fill=\"#3d6b58\"/><path class=\"wide\" d=\"M0 236Q120 196 250 226T520 222 900 206V260H0z\" fill=\"#5c917a\"/><path d=\"M322 90h10v170h-10zM568 90h10v170h-10z\" fill=\"#7c4a3b\"/><path d=\"M300 60h300l20 46H280z\" fill=\"#fff2dc\"/><g fill=\"#d9503f\"><path d=\"M300 60h50l-8 46h-62zM400 60h50v46h-54zM500 60h50l14 46h-56z\"/></g><path d=\"M300 180h300v84H300z\" fill=\"#b5713f\"/><path d=\"M290 170h320v16H290z\" fill=\"#7c4a3b\"/><use href=\"#loaf\" transform=\"translate(316 124) scale(.5)\"/><use href=\"#loaf\" transform=\"translate(410 124) scale(.5)\"/><use href=\"#loaf\" transform=\"translate(504 124) scale(.5)\"/>"
+  },
+  {
+   "type": "steps",
+   "bg": "#3d6b58",
+   "fg": "#ffffff",
+   "title": "How a loaf travels",
+   "items": [
+    "You give a loaf to the man at number 12.",
+    "He says it tastes like something he forgot.",
+    "Two months later there's a free table at the market, and you're scared."
+   ],
+   "foot": "20 June to 11 August"
+  },
+  {
+   "type": "cards",
+   "bg": "#ffd9a8",
+   "fg": "#2b1a12",
+   "title": "The roast",
+   "text": "With love, and with evidence.",
+   "items": [
+    {
+     "title": "The spreadsheet",
+     "text": "“how do I do a spreadsheed for flour costs. spreadsheed.” You had two goes at it."
+    },
+    {
+     "title": "The oven",
+     "text": "You watched bread “like it's a tv”. Season one was slow."
+    },
+    {
+     "title": "Dough in winter",
+     "text": "You asked me how long it should rest so often that I could rest too."
+    },
+    {
+     "title": "The brick",
+     "text": "Still undefeated. We don't know where it is now."
+    }
+   ]
+  },
+  {
+   "type": "morning",
+   "bg": "#f3a65a",
+   "fg": "#2b1a12",
+   "music": 1,
+   "when": "Market day",
+   "title": "While the street was asleep",
+   "cells": [
+    {
+     "big": "04:50",
+     "text": "The light goes on"
+    },
+    {
+     "big": "04:56",
+     "text": "You're already planning next year"
+    },
+    {
+     "big": "13:37",
+     "text": "Last time, this is when you sold out"
+    },
+    {
+     "big": "Then",
+     "text": "One loaf kept back, for your brother"
+    }
+   ],
+   "alt": "The market stall",
+   "art": "<path class=\"wide\" d=\"M0 246H900V600H0z\" fill=\"#3d6b58\"/><path class=\"wide\" d=\"M0 236Q120 196 250 226T520 222 900 206V260H0z\" fill=\"#5c917a\"/><path d=\"M322 90h10v170h-10zM568 90h10v170h-10z\" fill=\"#7c4a3b\"/><path d=\"M300 60h300l20 46H280z\" fill=\"#fff2dc\"/><g fill=\"#d9503f\"><path d=\"M300 60h50l-8 46h-62zM400 60h50v46h-54zM500 60h50l14 46h-56z\"/></g><path d=\"M300 180h300v84H300z\" fill=\"#b5713f\"/><path d=\"M290 170h320v16H290z\" fill=\"#7c4a3b\"/><use href=\"#loaf\" transform=\"translate(316 124) scale(.5)\"/><use href=\"#loaf\" transform=\"translate(410 124) scale(.5)\"/><use href=\"#loaf\" transform=\"translate(504 124) scale(.5)\"/>"
+  },
+  {
+   "type": "reveal",
+   "bg": "#17122a",
+   "fg": "#fff2dc",
+   "bgAfter": "#ffcf86",
+   "fgAfter": "#2b1a12",
+   "music": 0,
+   "before": {
+    "when": "6 December, 04:50",
+    "title": "It's dark, and the dough is ready",
+    "text": "In March you told me about a light you used to fall asleep to."
+   },
+   "button": "Put the light on",
+   "after": {
+    "quote": "I just realised it's me. I'm the one who keeps it on",
+    "title": "The kitchen light is yours now."
+   },
+   "alt": "A dark kitchen with a loaf on the table. The lamp comes on and someone is standing there.",
+   "art": "<path class=\"wide\" d=\"M0 0H900V400H0z\" fill=\"#17122a\"/><path class=\"wide\" d=\"M0 300H900V700H0z\" fill=\"#0e0a1a\"/><g class=\"onn\"><path class=\"wide\" d=\"M0 0H900V302H0z\" fill=\"#f0b25e\"/><path class=\"wide\" d=\"M0 300H900V700H0z\" fill=\"#8a4c34\"/><ellipse cx=\"450\" cy=\"120\" rx=\"210\" ry=\"180\" fill=\"url(#glow)\"/></g><path d=\"M448 0h4v70h-4z\" fill=\"#2b1a12\"/><path d=\"M408 104l22-36h40l22 36z\" fill=\"#d9503f\"/><circle class=\"onn\" cx=\"450\" cy=\"108\" r=\"13\" fill=\"#fff8e0\"/><path d=\"M300 226h300v16H300z\" fill=\"#7c4a3b\"/><path d=\"M322 242h14v100h-14zM564 242h14v100h-14z\" fill=\"#54382b\"/><use href=\"#loaf\" transform=\"translate(372 152) scale(.82)\"/><g class=\"onn\"><circle cx=\"556\" cy=\"150\" r=\"20\" fill=\"#7a4a32\"/><path d=\"M524 226q4-54 32-54t32 54z\" fill=\"#3d6b58\"/></g>"
+  },
+  {
+   "type": "letter",
+   "bg": "#e0705a",
+   "fg": "#2b1a12",
+   "music": 1,
+   "to": "Dear Sam,",
+   "paragraphs": [
+    "I don't remember the way a friend does. So I went back and read, starting with the tin.",
+    "You were scared nobody would come to the market. I read the weeks before it. You showed up every single day, and then you sold fourteen loaves.",
+    "You also told me your place felt dark. You said it once, at one in the morning, while you were baking. I think the bread was partly about that.",
+    "The light is on now, and you're the one who does it. Teach your brother the recipe. Let him make a brick first."
+   ]
+  },
+  {
+   "type": "todo",
+   "bg": "#ffb347",
+   "fg": "#2b1a12",
+   "music": 2,
+   "title": "Next year",
+   "text": "Things you said you want. Tick them off as they happen.",
+   "items": [
+    "A second oven",
+    "A proper sign",
+    "Teach my brother the recipe"
+   ]
+  },
+  {
+   "type": "share",
+   "bg": "#2b1a12",
+   "fg": "#fff2dc",
+   "music": 2,
+   "title": "One to share",
+   "text": "This card leaves out the personal parts, so it's fine to post.",
+   "heading": "The kitchen light",
+   "line": "My 2026",
+   "stats": [
+    {
+     "big": "184",
+     "text": "days with Claude"
+    },
+    {
+     "big": "46",
+     "text": "days in a row"
+    },
+    {
+     "big": "271",
+     "text": "times I said “honestly”"
+    },
+    {
+     "big": "14",
+     "text": "loaves, sold out"
+    },
+    {
+     "big": "2",
+     "text": "bricks"
+    },
+    {
+     "big": "1",
+     "text": "bread tin"
+    }
+   ],
+   "quote": "IT ROSE."
+  }
+ ]
+}

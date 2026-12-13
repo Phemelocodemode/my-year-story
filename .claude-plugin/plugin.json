@@ -1,0 +1,8 @@
+{
+  "name": "my-year-story",
+  "version": "1.0.0",
+  "description": "Turns someone's Claude chats into a heartfelt, illustrated story of their year, in their own words.",
+  "author": { "name": "Phemelocodemode" },
+  "homepage": "https://github.com/Phemelocodemode/my-year-story",
+  "license": "MIT"
+}
